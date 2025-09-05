@@ -1,0 +1,478 @@
+/* Custom Styles for ContentAI Pro */
+/* File: assets/css/style.css */
+
+/* Import Voice Input Styles */
+@import url('./voice-input.css');
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: #1f2937;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Loading Animation */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Card Hover Effects */
+.generator-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.generator-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Button Styles */
+.btn-primary {
+    background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.4);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #3B82F6;
+    border: 2px solid #3B82F6;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #3B82F6;
+    color: white;
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Icon Styles */
+.icon-primary {
+    color: #3B82F6;
+}
+
+.icon-secondary {
+    color: #10B981;
+}
+
+.icon-accent {
+    color: #8B5CF6;
+}
+
+/* Card Gradient Borders */
+.card-gradient-border {
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    padding: 2px;
+    border-radius: 12px;
+}
+
+.card-gradient-border > div {
+    background: white;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+/* Notification Styles */
+.notification-enter {
+    transform: translateX(100%);
+    opacity: 0;
+}
+
+.notification-enter-active {
+    transform: translateX(0);
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+.notification-exit {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.notification-exit-active {
+    transform: translateX(100%);
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+/* Loading Overlay */
+#loadingOverlay {
+    backdrop-filter: blur(4px);
+}
+
+/* Hero Section Enhancements */
+.hero-gradient {
+    background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 50%, #EC4899 100%);
+}
+
+/* Feature Cards */
+.feature-card {
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .generator-card {
+        margin-bottom: 1rem;
+    }
+    
+    .hero-gradient h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-gradient p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .generator-card {
+        padding: 1rem;
+    }
+    
+    .hero-gradient {
+        padding: 3rem 0;
+    }
+    
+    .hero-gradient h2 {
+        font-size: 1.75rem;
+    }
+}
+
+/* Animation Utilities */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide-up {
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Utility Classes */
+.text-gradient {
+    background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.shadow-soft {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.shadow-hover {
+    transition: box-shadow 0.3s ease;
+}
+
+.shadow-hover:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Focus States */
+button:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    ring: 2px;
+    ring-color: #3B82F6;
+    ring-opacity: 0.5;
+}
+
+/* Disabled States */
+.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* Loading States */
+.loading {
+    position: relative;
+    color: transparent;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f4f6;
+    border-top: 2px solid #3B82F6;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Product Description Display Styles */
+.product-description {
+    line-height: 1.7;
+    color: #374151;
+}
+
+.product-description p {
+    margin-bottom: 0.75rem;
+}
+
+.product-description strong {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.product-description .text-blue-600 {
+    color: #2563eb;
+    font-size: 1.05rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.product-description .text-green-600 {
+    color: #16a34a;
+    font-size: 1.05rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.product-description .text-purple-600 {
+    color: #9333ea;
+    font-size: 1.05rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+/* Bullet Points Styling */
+.product-description .flex.items-start {
+    margin-bottom: 0.5rem;
+}
+
+.product-description .flex.items-start .text-blue-500 {
+    color: #3b82f6;
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
+/* Remove extra whitespace */
+.text-gray-800 {
+    white-space: normal !important;
+}
+
+.text-gray-800 > :first-child {
+    margin-top: 0 !important;
+}
+
+.text-gray-800 > :last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Fix for content display area */
+.bg-white.border.border-gray-200 {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    hyphens: auto;
+}
+
+/* Social Media Post Styles */
+.social-post-content {
+    line-height: 1.6;
+    color: #374151;
+}
+
+.social-post-content p {
+    margin-bottom: 0.5rem;
+}
+
+.social-post-content .text-blue-600 {
+    color: #2563eb;
+    font-weight: 500;
+}
+
+.social-post-content .text-green-600 {
+    color: #16a34a;
+    font-weight: 500;
+}
+
+/* Blog Content Styles */
+.blog-content {
+    line-height: 1.8;
+    color: #374151;
+}
+
+.blog-content h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #111827;
+}
+
+.blog-content h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    margin-bottom: 0.75rem;
+    color: #1f2937;
+}
+
+.blog-content h3 {
+    font-size: 1.125rem;
+    font-weight: 500;
+    margin-top: 0.75rem;
+    margin-bottom: 0.5rem;
+    color: #374151;
+}
+
+.blog-content .flex.items-start {
+    margin-bottom: 0.5rem;
+}
+
+.blog-content .text-blog {
+    color: #6b21a8;
+}
+
+/* Marketing Copy Styles */
+.marketing-content {
+    line-height: 1.7;
+    color: #374151;
+}
+
+.marketing-content p {
+    margin-bottom: 0.75rem;
+}
+
+.marketing-content strong {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.marketing-content .text-purple-600 {
+    color: #9333ea;
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.marketing-content .text-blue-600 {
+    color: #2563eb;
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.marketing-content .text-green-600 {
+    color: #16a34a;
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.marketing-content .flex.items-start {
+    margin-bottom: 0.5rem;
+}
+
+.marketing-content .text-marketing {
+    color: #dc2626;
+    font-size: 1.1rem;
+}
+
+/* Remove whitespace for all content types */
+.product-description,
+.social-post-content,
+.blog-content,
+.marketing-content {
+    white-space: normal !important;
+}
+
+.product-description > :first-child,
+.social-post-content > :first-child,
+.blog-content > :first-child,
+.marketing-content > :first-child {
+    margin-top: 0 !important;
+}
+
+.product-description > :last-child,
+.social-post-content > :last-child,
+.blog-content > :last-child,
+.marketing-content > :last-child {
+    margin-bottom: 0 !important;
+}
